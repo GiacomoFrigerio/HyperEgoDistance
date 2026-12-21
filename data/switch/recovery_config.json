@@ -1,0 +1,15 @@
+{
+  "levels": [
+    0,
+    20,
+    60
+  ],
+  "backgrounds": 30,
+  "per_class": 6,
+  "seed": 913117,
+  "modules": 20,
+  "nodes": 140,
+  "bootstrap_seed": 32146,
+  "bootstrap_draws": 1000,
+  "bins": 20
+}

@@ -1,0 +1,55 @@
+{
+  "scope": "paper",
+  "start": "2009-06-04T15:09:40+00:00",
+  "end_exclusive": "2009-06-05T10:09:40+00:00",
+  "candidate_end_exclusive": "2009-06-05T10:12:40+00:00",
+  "trailing_seconds_excluded": 180.0,
+  "duration_seconds": [
+    300,
+    600,
+    1200
+  ],
+  "duration_minutes": [
+    5.0,
+    10.0,
+    20.0
+  ],
+  "n_slots": [
+    228,
+    114,
+    57
+  ],
+  "selected_events": 17963,
+  "selection_rule": "half/base/double median-duration calibration of 500-event blocks, rounded to readable clock durations",
+  "measurement_resolution_seconds": 20,
+  "calibration_median_500_event_seconds": 550.0,
+  "diagnostics": [
+    {
+      "window_minutes": 5.0,
+      "n_slots": 228,
+      "n_valid": 93,
+      "n_empty_or_invalid": 135,
+      "median_events_valid": 145.0,
+      "max_events": 1115,
+      "eligible_lags": 69
+    },
+    {
+      "window_minutes": 10.0,
+      "n_slots": 114,
+      "n_valid": 49,
+      "n_empty_or_invalid": 65,
+      "median_events_valid": 221.0,
+      "max_events": 2164,
+      "eligible_lags": 33
+    },
+    {
+      "window_minutes": 20.0,
+      "n_slots": 57,
+      "n_valid": 26,
+      "n_empty_or_invalid": 31,
+      "median_events_valid": 384.0,
+      "max_events": 3778,
+      "eligible_lags": 15
+    }
+  ]
+}

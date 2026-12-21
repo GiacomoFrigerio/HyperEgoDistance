@@ -1,0 +1,27 @@
+{
+  "benchmark_name": "families6_matched_smoke",
+  "n": 150,
+  "m": 250,
+  "n_realizations": 2,
+  "families": [
+    "RHG",
+    "CL",
+    "HSBM",
+    "HWS",
+    "FLAG",
+    "AFF"
+  ],
+  "profile": {
+    "2": 0.5,
+    "3": 0.3,
+    "4": 0.15,
+    "5": 0.05
+  },
+  "hyperego_variants": [
+    "hc",
+    "hcp"
+  ],
+  "linkage": "average",
+  "n_seeds": 2,
+  "level_mode": "all"
+}
